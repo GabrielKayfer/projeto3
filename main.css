@@ -1,0 +1,79 @@
+body {
+    font-family: Roboto, sans-serif;
+}
+
+.navbar {
+    background-color: #af7866e7;
+}
+
+#cabecalho .nav .nav-link.active {
+    background-color: #fff;
+    color: #503D42;
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-cardapio .nav-link.active:hover {
+    color: #fff;
+}
+
+.navbar-toggler {
+    background-color: #ffeae6;
+}
+
+.section-title {
+    font-family: Pacifico, cursive;
+}
+
+.evento-card {
+    background-color: #fff; /* opcional */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.cardapio-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.evento-card:hover,
+.cardapio-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+#sobre-o-restaurante, #cardapio {
+    background-color: #f0cbc2ad;
+}
+
+.text-colored {
+    color: #5f5255;
+}
+
+.nav-cardapio .nav-link.active,
+#fale-conosco button {
+    background-color: #443a3c;
+    color: #fff;
+}
+
+.nav-cardapio .nav-link:hover {
+    color: #5f5255;
+}
+
+.social-links li {
+    list-style: none;
+    display: inline;
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+@media (max-width: 767px) {
+    .carousel-item img {
+        height: 280px;
+    }
+
+    
+}
